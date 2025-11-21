@@ -1,1 +1,4 @@
 my.py
+__pycache__/
+FastAPI/
+.DS_Store
